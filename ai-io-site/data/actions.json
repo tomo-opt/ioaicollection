@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2026-12-03T00:40:09+00:00",
-    "lastSeenAt": "2026-12-03T00:40:09+00:00",
+    "effectiveDate": "2026-12-04T03:19:09+00:00",
+    "lastSeenAt": "2026-12-04T03:19:09+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2026-12-03T00:40:09+00:00",
-    "lastSeenAt": "2026-12-03T00:40:09+00:00",
+    "effectiveDate": "2026-12-04T03:19:09+00:00",
+    "lastSeenAt": "2026-12-04T03:19:09+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -77,5 +77,37 @@
     ],
     "reviewStatus": "publish",
     "discoveryQuery": ""
+  },
+  {
+    "id": "act-130bed91bc8a2708",
+    "title": "AI for Good Global Summit 2027",
+    "summary": "AI for Good Global Summit 2027 International Telecommunication Union",
+    "sourceUrl": "https://www.itu.int",
+    "sourceDomain": "itu.int",
+    "publisherUrl": "https://www.itu.int",
+    "publisherDomain": "itu.int",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1JDSUVneGVBc1FmN0JiUDI0TV82U1ZlRTlnVGR4VW1famhGa3o0S014SWZvellfdW5fZmRvUnhDQ3lNXzdGXzFTc3JEbjF2UU45djdNU0tad295Q3JVMFoyWXNheXEzYzJV?oc=5",
+    "sourceName": "ITU AI Open-Web Discovery",
+    "sourceLabelZh": "ITU / AI for Good 页面发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "International Telecommunication Union",
+    "sourceOrgLabel": "International Telecommunication Union",
+    "orgMatch": null,
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-11-19T08:50:57+00:00",
+    "effectiveDate": "2026-11-19T08:50:57+00:00",
+    "lastSeenAt": "2026-12-04T03:19:11+00:00",
+    "score": 50,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_or_subdomain_match",
+      "ai_cues:ai",
+      "action_cues:summit"
+    ],
+    "reviewStatus": "publish",
+    "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
   }
 ]
