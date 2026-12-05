@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2026-12-04T03:19:09+00:00",
-    "lastSeenAt": "2026-12-04T03:19:09+00:00",
+    "effectiveDate": "2026-12-05T10:53:33+00:00",
+    "lastSeenAt": "2026-12-05T10:53:33+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2026-12-04T03:19:09+00:00",
-    "lastSeenAt": "2026-12-04T03:19:09+00:00",
+    "effectiveDate": "2026-12-05T10:53:33+00:00",
+    "lastSeenAt": "2026-12-05T10:53:33+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -79,35 +79,76 @@
     "discoveryQuery": ""
   },
   {
-    "id": "act-130bed91bc8a2708",
-    "title": "AI for Good Global Summit 2027",
-    "summary": "AI for Good Global Summit 2027 International Telecommunication Union",
-    "sourceUrl": "https://www.itu.int",
-    "sourceDomain": "itu.int",
-    "publisherUrl": "https://www.itu.int",
-    "publisherDomain": "itu.int",
+    "id": "act-147ff7b5bfd6174a",
+    "title": "Co-operation against discrimination in the age of AI: Equality Bodies from the Western Balkans and Eastern Partnership regions strengthen skills",
+    "summary": "Co-operation against discrimination in the age of AI: Equality Bodies from the Western Balkans and Eastern Partnership regions strengthen skills www.coe.int",
+    "sourceUrl": "https://www.coe.int",
+    "sourceDomain": "coe.int",
+    "publisherUrl": "https://www.coe.int",
+    "publisherDomain": "coe.int",
     "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1JDSUVneGVBc1FmN0JiUDI0TV82U1ZlRTlnVGR4VW1famhGa3o0S014SWZvellfdW5fZmRvUnhDQ3lNXzdGXzFTc3JEbjF2UU45djdNU0tad295Q3JVMFoyWXNheXEzYzJV?oc=5",
-    "sourceName": "ITU AI Open-Web Discovery",
-    "sourceLabelZh": "ITU / AI for Good 页面发现",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdWd0YXRWYnllMXl4VDdVMEFVT3B0cFk5bEdBY0tGZVdWQ0RqUjg3TVRSNTFpYV80MWk2TXNVbjZYeVdTb29zVk90WDN0ejNXTjVEV09XUHpZSnZHbl9CUEJUdGViUVl2bWZJQTVzNHJqOUpOeUpKcmlMME5iUUcyUVlqOERTdlloQkZhS2lQbFMyOVNtNWpDeFlVenZOYllNM2tNbnRuaFh0WFBiTE0wQ2M1bWdzNjdHVC1ueF9GVnVhODFfZ2xqQlZSRnFMLVR3b3Z2VDk0NHBKeHVWODdTV2ljWkkwNW50eVFxREhRVUtkNUtqVWhnaG8xVFJwMzJxbkRyZHJ3MlRGQWU3U3c?oc=5",
+    "sourceName": "Council of Europe AI Open-Web Discovery",
+    "sourceLabelZh": "欧洲委员会 AI 页面发现",
     "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "International Telecommunication Union",
-    "sourceOrgLabel": "International Telecommunication Union",
+    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+    "sourceOrgLabel": "www.coe.int",
+    "orgMatch": {
+      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "nameZh": "",
+      "officialDomain": "coe.int",
+      "score": 6.0,
+      "reasons": [
+        "official_domain_match"
+      ]
+    },
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-12-04T11:13:21+00:00",
+    "effectiveDate": "2026-12-04T11:13:21+00:00",
+    "lastSeenAt": "2026-12-05T10:53:34+00:00",
+    "score": 74,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_domain_match",
+      "official_or_subdomain_match",
+      "ai_cues:ai",
+      "action_cues:partnership"
+    ],
+    "reviewStatus": "publish",
+    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
+  },
+  {
+    "id": "act-3ec7625da1f5afa0",
+    "title": "AI answers, you decide: a companion guide to the UNESCO Media and Information Literacy Curriculum",
+    "summary": "AI answers, you decide: a companion guide to the UNESCO Media and Information Literacy Curriculum UNESCO Digital Library",
+    "sourceUrl": "https://unesdoc.unesco.org",
+    "sourceDomain": "unesdoc.unesco.org",
+    "publisherUrl": "https://unesdoc.unesco.org",
+    "publisherDomain": "unesdoc.unesco.org",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBldFEwSTRJZUdGRGFZNVcxVl9kZmRlN3RYU2c1ZGJwR0FkcURKUkRlZTQ4WkdGR3M2VXU0UldvNFBXRmhvMHRaSnRXT1MtRDRtTnQ4aS1xeDB4emt3WW5V?oc=5",
+    "sourceName": "UNESCO AI Open-Web Discovery",
+    "sourceLabelZh": "UNESCO AI 页面发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "UNESCO Digital Library",
+    "sourceOrgLabel": "UNESCO Digital Library",
     "orgMatch": null,
     "actionType": [],
     "regions": [],
     "countries": [],
-    "publishedAt": "2026-11-19T08:50:57+00:00",
-    "effectiveDate": "2026-11-19T08:50:57+00:00",
-    "lastSeenAt": "2026-12-04T03:19:11+00:00",
+    "publishedAt": "2026-11-11T21:17:19+00:00",
+    "effectiveDate": "2026-11-11T21:17:19+00:00",
+    "lastSeenAt": "2026-12-05T10:53:34+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
       "official_or_subdomain_match",
       "ai_cues:ai",
-      "action_cues:summit"
+      "action_cues:curriculum"
     ],
     "reviewStatus": "publish",
-    "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
+    "discoveryQuery": "site:unesco.org (\"artificial intelligence\" OR AI) when:180d"
   }
 ]
