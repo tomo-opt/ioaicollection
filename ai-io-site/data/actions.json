@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2026-12-11T18:21:52+00:00",
-    "lastSeenAt": "2026-12-11T18:21:52+00:00",
+    "effectiveDate": "2026-12-12T17:00:04+00:00",
+    "lastSeenAt": "2026-12-12T17:00:04+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2026-12-11T18:21:52+00:00",
-    "lastSeenAt": "2026-12-11T18:21:52+00:00",
+    "effectiveDate": "2026-12-12T17:00:04+00:00",
+    "lastSeenAt": "2026-12-12T17:00:04+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -77,47 +77,6 @@
     ],
     "reviewStatus": "publish",
     "discoveryQuery": ""
-  },
-  {
-    "id": "act-147ff7b5bfd6174a",
-    "title": "Co-operation against discrimination in the age of AI: Equality Bodies from the Western Balkans and Eastern Partnership regions strengthen skills",
-    "summary": "Co-operation against discrimination in the age of AI: Equality Bodies from the Western Balkans and Eastern Partnership regions strengthen skills www.coe.int",
-    "sourceUrl": "https://www.coe.int",
-    "sourceDomain": "coe.int",
-    "publisherUrl": "https://www.coe.int",
-    "publisherDomain": "coe.int",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdWd0YXRWYnllMXl4VDdVMEFVT3B0cFk5bEdBY0tGZVdWQ0RqUjg3TVRSNTFpYV80MWk2TXNVbjZYeVdTb29zVk90WDN0ejNXTjVEV09XUHpZSnZHbl9CUEJUdGViUVl2bWZJQTVzNHJqOUpOeUpKcmlMME5iUUcyUVlqOERTdlloQkZhS2lQbFMyOVNtNWpDeFlVenZOYllNM2tNbnRuaFh0WFBiTE0wQ2M1bWdzNjdHVC1ueF9GVnVhODFfZ2xqQlZSRnFMLVR3b3Z2VDk0NHBKeHVWODdTV2ljWkkwNW50eVFxREhRVUtkNUtqVWhnaG8xVFJwMzJxbkRyZHJ3MlRGQWU3U3c?oc=5",
-    "sourceName": "Council of Europe AI Open-Web Discovery",
-    "sourceLabelZh": "欧洲委员会 AI 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-    "sourceOrgLabel": "www.coe.int",
-    "orgMatch": {
-      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-      "nameZh": "",
-      "officialDomain": "coe.int",
-      "score": 6.0,
-      "reasons": [
-        "official_domain_match"
-      ]
-    },
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-12-04T11:13:21+00:00",
-    "effectiveDate": "2026-12-04T11:13:21+00:00",
-    "lastSeenAt": "2026-12-11T18:21:53+00:00",
-    "score": 74,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_domain_match",
-      "official_or_subdomain_match",
-      "ai_cues:ai",
-      "action_cues:partnership"
-    ],
-    "reviewStatus": "publish",
-    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-eafd62b620c76986",
@@ -140,7 +99,7 @@
     "countries": [],
     "publishedAt": "2026-12-04T04:48:55+00:00",
     "effectiveDate": "2026-12-04T04:48:55+00:00",
-    "lastSeenAt": "2026-12-11T18:21:54+00:00",
+    "lastSeenAt": "2026-12-12T17:00:05+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -172,7 +131,7 @@
     "countries": [],
     "publishedAt": "2026-11-25T16:27:18+00:00",
     "effectiveDate": "2026-11-25T16:27:18+00:00",
-    "lastSeenAt": "2026-12-11T18:21:54+00:00",
+    "lastSeenAt": "2026-12-12T17:00:06+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -204,7 +163,7 @@
     "countries": [],
     "publishedAt": "2026-11-11T12:38:29+00:00",
     "effectiveDate": "2026-11-11T12:38:29+00:00",
-    "lastSeenAt": "2026-12-11T18:21:54+00:00",
+    "lastSeenAt": "2026-12-12T17:00:06+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
