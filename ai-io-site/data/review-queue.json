@@ -20,7 +20,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T20:08:27+00:00",
     "effectiveDate": "2026-12-14T20:08:27+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -51,7 +51,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T15:13:17+00:00",
     "effectiveDate": "2026-12-14T15:13:17+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -83,7 +83,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T15:13:17+00:00",
     "effectiveDate": "2026-12-14T15:13:17+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -115,7 +115,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T15:13:16+00:00",
     "effectiveDate": "2026-12-14T15:13:16+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -127,15 +127,15 @@
     "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
   },
   {
-    "id": "act-372b9842e8c22d77",
-    "title": "Ambassador Warns of Increased Civilian Casualties from AI Weapons",
-    "summary": "Ambassador Warns of Increased Civilian Casualties from AI Weapons OECD AI Policy Observatory",
+    "id": "act-df97abfc27b68724",
+    "title": "Fake AI App Causes Financial Harm Amid Security Concerns Over Meta's Muse Launch in Taiwan",
+    "summary": "Fake AI App Causes Financial Harm Amid Security Concerns Over Meta's Muse Launch in Taiwan OECD AI Policy Observatory",
     "sourceUrl": "https://oecd.ai",
     "sourceDomain": "oecd.ai",
     "publisherUrl": "https://oecd.ai",
     "publisherDomain": "oecd.ai",
     "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BRDNtZTNNMHdMSVU5aE5yQlFORTExT2pwSXRvbDFOVDBUZ0dxNFpVcnhTejM2MkF0NE1ncUNPUHZvckFWb3UtbkR6dVB3X25sRl9QMXNuZw?oc=5",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zUmZ3VFFkNGlUWGdxWXhIc2JvWWhtNGpXYnZsQVFJdW9fTFB1MUFUMUFQRE1pUHNGcjdhMmtTOG5LM1F6aDRQODhZaG8ydm4waV80TFBzRQ?oc=5",
     "sourceName": "OECD AI Open-Web Discovery",
     "sourceLabelZh": "OECD.AI 官方站发现",
     "sourceType": "trusted_domain_discovery",
@@ -145,15 +145,15 @@
     "actionType": [],
     "regions": [],
     "countries": [],
-    "publishedAt": "2026-12-14T10:25:22+00:00",
-    "effectiveDate": "2026-12-14T10:25:22+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
-    "score": 50,
+    "publishedAt": "2026-12-12T08:00:00+00:00",
+    "effectiveDate": "2026-12-12T08:00:00+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
+    "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
       "official_or_subdomain_match",
       "ai_cues:ai",
-      "action_cues:policy"
+      "action_cues:launch,policy"
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
@@ -179,7 +179,7 @@
     "countries": [],
     "publishedAt": "2026-12-11T15:17:24+00:00",
     "effectiveDate": "2026-12-11T15:17:24+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 62,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -211,7 +211,7 @@
     "countries": [],
     "publishedAt": "2026-12-11T10:19:06+00:00",
     "effectiveDate": "2026-12-11T10:19:06+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -221,6 +221,46 @@
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
+  },
+  {
+    "id": "act-0b1fba28ea1dd71e",
+    "title": "Addressing the Committee of Ministers on four human rights priorities: Ukraine, AI, Migration, and policing of protests",
+    "summary": "Addressing the Committee of Ministers on four human rights priorities: Ukraine, AI, Migration, and policing of protests www.coe.int",
+    "sourceUrl": "https://www.coe.int",
+    "sourceDomain": "coe.int",
+    "publisherUrl": "https://www.coe.int",
+    "publisherDomain": "coe.int",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT0ZhdldMaVBEb2lvS3BjQVNUV2NZY2N4SW5NalJZdkVlOEQ4dDhIYXNwc0wzc1l1VWx4SjBqN2E1aHU2alpNejZCWGhvcklZYkMtVHpUa1E1WVZtemM1bVNZUEpZUFY1eV9memdhLWRwQXdDcFUxR0hpNkVxTlduUkdydU95UDN0OXk1U1ZSOEdqMkhJT184ZGpUMi1xdWsxVmJKNHZUampqOE41czdhcXVqV3p6dXBuUV9KM29seGh6T3BWTVhsaEVXYnNjN2JoYTJtQW55QWk0Vkk4a0ZlV0FJLWdKbVJrZ3RxdUpB?oc=5",
+    "sourceName": "Council of Europe AI Open-Web Discovery",
+    "sourceLabelZh": "欧洲委员会 AI 页面发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+    "sourceOrgLabel": "www.coe.int",
+    "orgMatch": {
+      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "nameZh": "",
+      "officialDomain": "coe.int",
+      "score": 6.0,
+      "reasons": [
+        "official_domain_match"
+      ]
+    },
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-12-09T15:19:05+00:00",
+    "effectiveDate": "2026-12-09T15:19:05+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
+    "score": 66,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_domain_match",
+      "official_or_subdomain_match",
+      "ai_cues:ai"
+    ],
+    "reviewStatus": "review",
+    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-815ad8c80dd02de0",
@@ -251,7 +291,7 @@
     "countries": [],
     "publishedAt": "2026-12-08T10:43:32+00:00",
     "effectiveDate": "2026-12-08T10:43:32+00:00",
-    "lastSeenAt": "2026-12-15T21:49:56+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -261,37 +301,6 @@
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
-  },
-  {
-    "id": "act-c48045f569cf5adb",
-    "title": "Agreed ToR of the proposed Focus Group on AI + E",
-    "summary": "Agreed ToR of the proposed Focus Group on AI + E International Telecommunication Union",
-    "sourceUrl": "https://www.itu.int",
-    "sourceDomain": "itu.int",
-    "publisherUrl": "https://www.itu.int",
-    "publisherDomain": "itu.int",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZXNZcDgzeklpU0I1RnNpTlUyYXk1elkydzZkbE5WaFA2WVl4a2ZEWmR3Mks2QnJVNzRwbVpsTDBXY1pIbGt4TXFDTE9LcjI0NjlLb3owMXNJWnI4a0d0UjhIRi1nSUxmeVdlWHVuMFJPY2VIYWwwUjdzcVdBTzkzT2xBM0V0N2pscFdPZ1pkSktTM005S1JEblE1bUU0Tjd3RWQ4elZNUVE?oc=5",
-    "sourceName": "ITU AI Open-Web Discovery",
-    "sourceLabelZh": "ITU / AI for Good 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "International Telecommunication Union",
-    "sourceOrgLabel": "International Telecommunication Union",
-    "orgMatch": null,
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-12-08T09:47:33+00:00",
-    "effectiveDate": "2026-12-08T09:47:33+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
-    "score": 42,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_or_subdomain_match",
-      "ai_cues:ai"
-    ],
-    "reviewStatus": "review",
-    "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-719d9e608bc82094",
@@ -314,7 +323,7 @@
     "countries": [],
     "publishedAt": "2026-12-07T16:25:05+00:00",
     "effectiveDate": "2026-12-07T16:25:05+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -345,7 +354,7 @@
     "countries": [],
     "publishedAt": "2026-12-07T08:00:00+00:00",
     "effectiveDate": "2026-12-07T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -376,7 +385,7 @@
     "countries": [],
     "publishedAt": "2026-12-05T02:36:01+00:00",
     "effectiveDate": "2026-12-05T02:36:01+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -415,7 +424,7 @@
     "countries": [],
     "publishedAt": "2026-12-04T13:01:35+00:00",
     "effectiveDate": "2026-12-04T13:01:35+00:00",
-    "lastSeenAt": "2026-12-15T21:49:56+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -447,7 +456,7 @@
     "countries": [],
     "publishedAt": "2026-12-03T08:00:00+00:00",
     "effectiveDate": "2026-12-03T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -486,7 +495,7 @@
     "countries": [],
     "publishedAt": "2026-12-02T20:08:31+00:00",
     "effectiveDate": "2026-12-02T20:08:31+00:00",
-    "lastSeenAt": "2026-12-15T21:49:56+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -518,7 +527,7 @@
     "countries": [],
     "publishedAt": "2026-12-01T08:00:00+00:00",
     "effectiveDate": "2026-12-01T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -558,7 +567,7 @@
     "countries": [],
     "publishedAt": "2026-11-30T08:00:00+00:00",
     "effectiveDate": "2026-11-30T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:56+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -590,7 +599,7 @@
     "countries": [],
     "publishedAt": "2026-11-26T08:00:00+00:00",
     "effectiveDate": "2026-11-26T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:57+00:00",
+    "lastSeenAt": "2026-12-16T13:34:22+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -621,7 +630,7 @@
     "countries": [],
     "publishedAt": "2026-11-25T08:00:00+00:00",
     "effectiveDate": "2026-11-25T08:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:55+00:00",
+    "lastSeenAt": "2026-12-16T13:34:20+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -653,7 +662,7 @@
     "countries": [],
     "publishedAt": "2026-07-26T07:00:00+00:00",
     "effectiveDate": "2026-07-26T07:00:00+00:00",
-    "lastSeenAt": "2026-12-15T21:49:56+00:00",
+    "lastSeenAt": "2026-12-16T13:34:21+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
