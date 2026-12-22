@@ -20,7 +20,7 @@
     "countries": [],
     "publishedAt": "2026-12-18T08:00:00+00:00",
     "effectiveDate": "2026-12-18T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -60,7 +60,7 @@
     "countries": [],
     "publishedAt": "2026-12-17T08:26:32+00:00",
     "effectiveDate": "2026-12-17T08:26:32+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 72,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -70,6 +70,37 @@
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
+  },
+  {
+    "id": "act-e091337d15ff7851",
+    "title": "Who pays for the news that powers AI? UNESCO sets out a path towards fair compensation",
+    "summary": "Who pays for the news that powers AI? UNESCO sets out a path towards fair compensation UNESCO",
+    "sourceUrl": "https://www.unesco.org",
+    "sourceDomain": "unesco.org",
+    "publisherUrl": "https://www.unesco.org",
+    "publisherDomain": "unesco.org",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekhXdXVwaXpJVFNweTBObTktQ25KX3J5eFMxTnp3RFM2bFJmNWZ1RXVSMzYzclJoSUg5QkpjZjlFMHFZSHZwZndLVTB1UEJaT3pzQUg0VFlIVjY1dU90OXlnYm0wSmFncnpzMzVPWEp4QTZqSC1KSTdQaDlXWmlaSjdYTGZaeV9nM0pLOUF6aFNnWFl4cHQ4eksxbFJEZnNBVUV6ekU4TEo?oc=5",
+    "sourceName": "UNESCO AI Open-Web Discovery",
+    "sourceLabelZh": "UNESCO AI 页面发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "UNESCO",
+    "sourceOrgLabel": "UNESCO",
+    "orgMatch": null,
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-12-17T08:00:00+00:00",
+    "effectiveDate": "2026-12-17T08:00:00+00:00",
+    "lastSeenAt": "2026-12-22T09:08:43+00:00",
+    "score": 42,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_or_subdomain_match",
+      "ai_cues:ai"
+    ],
+    "reviewStatus": "review",
+    "discoveryQuery": "site:unesco.org (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-27ae3322b85d5762",
@@ -92,7 +123,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T15:13:17+00:00",
     "effectiveDate": "2026-12-14T15:13:17+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -124,7 +155,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T15:13:16+00:00",
     "effectiveDate": "2026-12-14T15:13:16+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -156,7 +187,7 @@
     "countries": [],
     "publishedAt": "2026-12-12T10:29:33+00:00",
     "effectiveDate": "2026-12-12T10:29:33+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -188,13 +219,45 @@
     "countries": [],
     "publishedAt": "2026-12-11T15:17:24+00:00",
     "effectiveDate": "2026-12-11T15:17:24+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 62,
     "scoreReasons": [
       "trusted_domain_discovery",
       "official_or_subdomain_match",
       "ai_cues:ai,artificial intelligence",
       "action_cues:assessment,policy"
+    ],
+    "reviewStatus": "review",
+    "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
+  },
+  {
+    "id": "act-0df2ce01881e40aa",
+    "title": "AI Solutions for the Public Sector",
+    "summary": "AI Solutions for the Public Sector OECD AI Policy Observatory",
+    "sourceUrl": "https://oecd.ai",
+    "sourceDomain": "oecd.ai",
+    "publisherUrl": "https://oecd.ai",
+    "publisherDomain": "oecd.ai",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVE2UlJEb2U5M3ZqVGFnTnFpZHlsSVg2akhPMmZ6eGppbWllZTlNVmI0TU4zLWUzNC1QZ3FPZGFVNktOQ3FNY2wtTWRZaFpFT0R6aEFfQjQxd0pjeWtLMkJpVjFhbndlTjlTaGRITnVNdU91ZUtYQW9aTUtmdWh0cmVUQkdjY1ZKOXFZ?oc=5",
+    "sourceName": "OECD AI Open-Web Discovery",
+    "sourceLabelZh": "OECD.AI 官方站发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "OECD AI Policy Observatory",
+    "sourceOrgLabel": "OECD AI Policy Observatory",
+    "orgMatch": null,
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-12-11T08:00:00+00:00",
+    "effectiveDate": "2026-12-11T08:00:00+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
+    "score": 50,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_or_subdomain_match",
+      "ai_cues:ai",
+      "action_cues:policy"
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
@@ -220,7 +283,7 @@
     "countries": [],
     "publishedAt": "2026-12-09T08:00:00+00:00",
     "effectiveDate": "2026-12-09T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -260,7 +323,7 @@
     "countries": [],
     "publishedAt": "2026-12-09T08:00:00+00:00",
     "effectiveDate": "2026-12-09T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -272,36 +335,44 @@
     "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
-    "id": "act-849190e72d29ff7e",
-    "title": "CSDD Internal AI Assistant for Vehicle Registration and Customer Service Support",
-    "summary": "CSDD Internal AI Assistant for Vehicle Registration and Customer Service Support OECD AI Policy Observatory",
-    "sourceUrl": "https://oecd.ai",
-    "sourceDomain": "oecd.ai",
-    "publisherUrl": "https://oecd.ai",
-    "publisherDomain": "oecd.ai",
+    "id": "act-815ad8c80dd02de0",
+    "title": "Guidelines on AI-influenced evidence including “deepfakes” in judicial proceedings",
+    "summary": "Guidelines on AI-influenced evidence including “deepfakes” in judicial proceedings Council of Europe",
+    "sourceUrl": "https://www.coe.int",
+    "sourceDomain": "coe.int",
+    "publisherUrl": "https://www.coe.int",
+    "publisherDomain": "coe.int",
     "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEJoS0tUV3g3R3NsSGhkNUw0VDBReXNyZHZzeTJtVE1paW5qclM0OEQ0RHFKNFFzRG90ckVwTXktb1NXd3I3SzhFUEJKWE1KeE1vTW9KNVA0aG9mYThjNzgwWWFlSjhrOG5Ib2U4bHl1TlIyT191ZzFVSjY4c0xaa0tPbFNvdHNVZ19jR3FleW1iUmJJX2FLZkhaYUhINnVwS1M2YW10alg5ejNYWWd2Mkw5QXM5dFJMS1FUWm1RbFYwZElqZkN4eQ?oc=5",
-    "sourceName": "OECD AI Open-Web Discovery",
-    "sourceLabelZh": "OECD.AI 官方站发现",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2NLVkQ5LTRVUUtNY3ZwZlltNWxGbTEzdzFENU1YSmk2RWZ2OENGTm5IN1JleUw5akItT3ozYWpPaGUwZ0hNeTRDNkRHUVRJdlRybmZMNWpkMVJyN0g1RDlueE8wcC1XVDVnVXJGWnM1aFUzSVh2VTFodjFXdS1RUDY2R05Wa2pmY2dEMEFjWm95UjBpZXV5dHJ2djA4WlhhWWVrOVhtODFOSXMzSlJlUGF1Nmg2cXM?oc=5",
+    "sourceName": "Council of Europe AI Open-Web Discovery",
+    "sourceLabelZh": "欧洲委员会 AI 页面发现",
     "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "OECD AI Policy Observatory",
-    "sourceOrgLabel": "OECD AI Policy Observatory",
-    "orgMatch": null,
+    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+    "sourceOrgLabel": "Council of Europe",
+    "orgMatch": {
+      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "nameZh": "",
+      "officialDomain": "coe.int",
+      "score": 6.0,
+      "reasons": [
+        "official_domain_match"
+      ]
+    },
     "actionType": [],
     "regions": [],
     "countries": [],
-    "publishedAt": "2026-12-08T17:41:18+00:00",
-    "effectiveDate": "2026-12-08T17:41:18+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
-    "score": 50,
+    "publishedAt": "2026-12-08T08:00:00+00:00",
+    "effectiveDate": "2026-12-08T08:00:00+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
+    "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
+      "official_domain_match",
       "official_or_subdomain_match",
-      "ai_cues:ai",
-      "action_cues:policy"
+      "ai_cues:ai"
     ],
     "reviewStatus": "review",
-    "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
+    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-bb8d7601df0c4e48",
@@ -324,43 +395,12 @@
     "countries": [],
     "publishedAt": "2026-12-07T08:00:00+00:00",
     "effectiveDate": "2026-12-07T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:38+00:00",
+    "lastSeenAt": "2026-12-22T09:08:43+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
       "official_or_subdomain_match",
       "ai_cues:ai"
-    ],
-    "reviewStatus": "review",
-    "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
-  },
-  {
-    "id": "act-1c662290d4eebc97",
-    "title": "Memristive technologies in spatial artificial intelligence architectures: A comprehensive review of advantages, bottlenecks, and mitigation strategies",
-    "summary": "Memristive technologies in spatial artificial intelligence architectures: A comprehensive review of advantages, bottlenecks, and mitigation strategies International Telecommunication Union",
-    "sourceUrl": "https://www.itu.int",
-    "sourceDomain": "itu.int",
-    "publisherUrl": "https://www.itu.int",
-    "publisherDomain": "itu.int",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnFzc0pmcEEzcXc2b0VqMENsV3NUN2hia2VfTmdUNS0zYkpRRmhxcU1TYjJyRUhGSkZSVUFfSzk5eGNJZkxhdmVlMVZzSDhaZTZSZGZsVkZWQVRvTGNYemxCQWFQUHUxTXNYU1ZpaDFKZmRJMng3aWJxRVZ4Q1g5U2locHFuVXN6YlZkZFZEX29DVGljODZWTThRTnc?oc=5",
-    "sourceName": "ITU AI Open-Web Discovery",
-    "sourceLabelZh": "ITU / AI for Good 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "International Telecommunication Union",
-    "sourceOrgLabel": "International Telecommunication Union",
-    "orgMatch": null,
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-12-05T02:36:01+00:00",
-    "effectiveDate": "2026-12-05T02:36:01+00:00",
-    "lastSeenAt": "2026-12-21T09:08:38+00:00",
-    "score": 42,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_or_subdomain_match",
-      "ai_cues:artificial intelligence"
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
@@ -392,9 +432,9 @@
     "actionType": [],
     "regions": [],
     "countries": [],
-    "publishedAt": "2026-12-04T13:01:35+00:00",
-    "effectiveDate": "2026-12-04T13:01:35+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "publishedAt": "2026-12-04T08:00:00+00:00",
+    "effectiveDate": "2026-12-04T08:00:00+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 66,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -426,7 +466,7 @@
     "countries": [],
     "publishedAt": "2026-12-02T08:00:00+00:00",
     "effectiveDate": "2026-12-02T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
+    "lastSeenAt": "2026-12-22T09:08:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -436,46 +476,6 @@
     ],
     "reviewStatus": "review",
     "discoveryQuery": "site:oecd.ai (\"artificial intelligence\" OR AI OR \"machine learning\") when:180d"
-  },
-  {
-    "id": "act-95cb3722d19112b1",
-    "title": "CEPEJ, UNESCO and the High Judicial Council join forces to improve the integration of artificial intelligence in the Moroccan judicial system",
-    "summary": "CEPEJ, UNESCO and the High Judicial Council join forces to improve the integration of artificial intelligence in the Moroccan judicial system www.coe.int",
-    "sourceUrl": "https://www.coe.int",
-    "sourceDomain": "coe.int",
-    "publisherUrl": "https://www.coe.int",
-    "publisherDomain": "coe.int",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcXVpYS1vOEhsZHgwUDE1TkJ4VzVBRDdaQkhWS3dtOVR0WTVLam9ic2tLY05fZ094T1ZNaEIzZzN0OTBMRmIwOVp2cm5vVmV6VF9EVkJqU0tPZmtNME1YeGtvSUtWODlyellIX1hqSzlwNDdSbDcxTzQwMHNva3N1T1poTHNLRDdzNXNWbi14dGh0N0hucDdMOEdMNU9GU3Y2ZE90dUNFNmZfU1RlSXYzZmtFRTlWUGFQVU9vOTlIcmpOVnJfaEZKYmF3Z1JiS2RZUmpOZTBPZE9FMTM1S0tWUk01Nm5qdzI2cEg1NllDbW1kOEwxb1FCVHF3TWlwYzZDZzR3TmNn?oc=5",
-    "sourceName": "Council of Europe AI Open-Web Discovery",
-    "sourceLabelZh": "欧洲委员会 AI 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-    "sourceOrgLabel": "www.coe.int",
-    "orgMatch": {
-      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-      "nameZh": "",
-      "officialDomain": "coe.int",
-      "score": 6.0,
-      "reasons": [
-        "official_domain_match"
-      ]
-    },
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-11-30T08:00:00+00:00",
-    "effectiveDate": "2026-11-30T08:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:37+00:00",
-    "score": 66,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_domain_match",
-      "official_or_subdomain_match",
-      "ai_cues:artificial intelligence"
-    ],
-    "reviewStatus": "review",
-    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-c3f1926217c61066",
@@ -498,7 +498,7 @@
     "countries": [],
     "publishedAt": "2026-07-17T07:00:00+00:00",
     "effectiveDate": "2026-07-17T07:00:00+00:00",
-    "lastSeenAt": "2026-12-21T09:08:38+00:00",
+    "lastSeenAt": "2026-12-22T09:08:43+00:00",
     "score": 42,
     "scoreReasons": [
       "trusted_domain_discovery",
