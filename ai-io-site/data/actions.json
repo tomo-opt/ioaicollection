@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2026-12-22T09:08:41+00:00",
-    "lastSeenAt": "2026-12-22T09:08:41+00:00",
+    "effectiveDate": "2026-12-23T08:53:41+00:00",
+    "lastSeenAt": "2026-12-23T08:53:41+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2026-12-22T09:08:41+00:00",
-    "lastSeenAt": "2026-12-22T09:08:41+00:00",
+    "effectiveDate": "2026-12-23T08:53:41+00:00",
+    "lastSeenAt": "2026-12-23T08:53:41+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -99,7 +99,7 @@
     "countries": [],
     "publishedAt": "2026-12-18T08:00:00+00:00",
     "effectiveDate": "2026-12-18T08:00:00+00:00",
-    "lastSeenAt": "2026-12-22T09:08:43+00:00",
+    "lastSeenAt": "2026-12-23T08:53:42+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -131,7 +131,7 @@
     "countries": [],
     "publishedAt": "2026-12-15T13:12:58+00:00",
     "effectiveDate": "2026-12-15T13:12:58+00:00",
-    "lastSeenAt": "2026-12-22T09:08:43+00:00",
+    "lastSeenAt": "2026-12-23T08:53:43+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -171,7 +171,7 @@
     "countries": [],
     "publishedAt": "2026-12-14T13:08:40+00:00",
     "effectiveDate": "2026-12-14T13:08:40+00:00",
-    "lastSeenAt": "2026-12-22T09:08:42+00:00",
+    "lastSeenAt": "2026-12-23T08:53:42+00:00",
     "score": 74,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -212,7 +212,7 @@
     "countries": [],
     "publishedAt": "2026-12-11T08:00:00+00:00",
     "effectiveDate": "2026-12-11T08:00:00+00:00",
-    "lastSeenAt": "2026-12-22T09:08:42+00:00",
+    "lastSeenAt": "2026-12-23T08:53:42+00:00",
     "score": 74,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -245,7 +245,7 @@
     "countries": [],
     "publishedAt": "2026-11-11T21:17:19+00:00",
     "effectiveDate": "2026-11-11T21:17:19+00:00",
-    "lastSeenAt": "2026-12-22T09:08:43+00:00",
+    "lastSeenAt": "2026-12-23T08:53:42+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
