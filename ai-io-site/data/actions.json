@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2026-12-28T09:57:12+00:00",
-    "lastSeenAt": "2026-12-28T09:57:12+00:00",
+    "effectiveDate": "2026-12-29T09:44:04+00:00",
+    "lastSeenAt": "2026-12-29T09:44:04+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2026-12-28T09:57:12+00:00",
-    "lastSeenAt": "2026-12-28T09:57:12+00:00",
+    "effectiveDate": "2026-12-29T09:44:04+00:00",
+    "lastSeenAt": "2026-12-29T09:44:04+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -77,6 +77,47 @@
     ],
     "reviewStatus": "publish",
     "discoveryQuery": ""
+  },
+  {
+    "id": "act-c221a95f584df1a6",
+    "title": "ECML’s Professional Network Forum meets in Graz to strengthen cooperation and explore the role of AI in language education",
+    "summary": "ECML’s Professional Network Forum meets in Graz to strengthen cooperation and explore the role of AI in language education www.coe.int",
+    "sourceUrl": "https://www.coe.int",
+    "sourceDomain": "coe.int",
+    "publisherUrl": "https://www.coe.int",
+    "publisherDomain": "coe.int",
+    "resolvedUrl": "",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhZSjdJMWpRT1kxdTFDZ2NHOGVJSUdvc0FUbHJFcHo1bnAycjA0eHN2cXM2TGlRYTZMdXhnMjRleEgzbV9Zdi04SGQ4ZzIzQzZpQnh2TTg4SEFocTQ4ME5HaWRKb1doU0o2eEhMakJGYWxad1RybnZsd243c1VfQVF0RGRZRlk2UF9DZURrTVJhc2lDQTNSUmlsR2JEeEhQeHFYaVB4M0VsazhoTVhOOG15U0VsQ0JhSWttVE12Wl9EYVNTd1NZU1NsNXNfa3lyMEd6LTB6eE94ZEU0eGZRSGthUXlveDhFWjNvV21iaVRkWHM?oc=5",
+    "sourceName": "Council of Europe AI Open-Web Discovery",
+    "sourceLabelZh": "欧洲委员会 AI 页面发现",
+    "sourceType": "trusted_domain_discovery",
+    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+    "sourceOrgLabel": "www.coe.int",
+    "orgMatch": {
+      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "nameZh": "",
+      "officialDomain": "coe.int",
+      "score": 6.0,
+      "reasons": [
+        "official_domain_match"
+      ]
+    },
+    "actionType": [],
+    "regions": [],
+    "countries": [],
+    "publishedAt": "2026-12-23T08:41:03+00:00",
+    "effectiveDate": "2026-12-23T08:41:03+00:00",
+    "lastSeenAt": "2026-12-29T09:44:05+00:00",
+    "score": 74,
+    "scoreReasons": [
+      "trusted_domain_discovery",
+      "official_domain_match",
+      "official_or_subdomain_match",
+      "ai_cues:ai",
+      "action_cues:forum"
+    ],
+    "reviewStatus": "publish",
+    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-3370c4aaae23c650",
@@ -99,7 +140,7 @@
     "countries": [],
     "publishedAt": "2026-12-18T08:00:00+00:00",
     "effectiveDate": "2026-12-18T08:00:00+00:00",
-    "lastSeenAt": "2026-12-28T09:57:14+00:00",
+    "lastSeenAt": "2026-12-29T09:44:06+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -131,7 +172,7 @@
     "countries": [],
     "publishedAt": "2026-12-15T08:00:00+00:00",
     "effectiveDate": "2026-12-15T08:00:00+00:00",
-    "lastSeenAt": "2026-12-28T09:57:14+00:00",
+    "lastSeenAt": "2026-12-29T09:44:06+00:00",
     "score": 50,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -143,67 +184,44 @@
     "discoveryQuery": "site:itu.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
-    "id": "act-bf36221a37960ea6",
-    "title": "9th Euro-Arab Youth Forum Youth blueprint - Balancing AI innovation and climate impact 10th-14th November 2026 European Youth Centre Budapest Program",
-    "summary": "9th Euro-Arab Youth Forum Youth blueprint - Balancing AI innovation and climate impact 10th-14th November 2026 European Youth Centre Budapest Program rm.coe.int",
-    "sourceUrl": "https://rm.coe.int",
-    "sourceDomain": "rm.coe.int",
-    "publisherUrl": "https://rm.coe.int",
-    "publisherDomain": "rm.coe.int",
+    "id": "act-83d4ad5d2cf2b57e",
+    "title": "Conference “Constitutional Justice in Dialogue: Judicial Co-operation, Artificial Intelligence and Civic Participation”",
+    "summary": "Conference “Constitutional Justice in Dialogue: Judicial Co-operation, Artificial Intelligence and Civic Participation” www.coe.int",
+    "sourceUrl": "https://www.coe.int",
+    "sourceDomain": "coe.int",
+    "publisherUrl": "https://www.coe.int",
+    "publisherDomain": "coe.int",
     "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02akd0UnFpV2VObC1zSWltN2p4a0VPcXhvY3JneWxETkN4dDNQaVhxeE5PbGwwajNsREZKZEh0SE54TUdtNEtnZGFWT0NZYV9jSUhLY3FpYjZFU2JXQ3JQN0lKVUYwV1JmVmhSRC02RmllZFA3bWd3?oc=5",
+    "discoveryLink": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcHlNempKSGJYV1JWV1ZkUldpSTdIREFLUVItZE9wV21NR0EyY1NzTDlDZy1wQnQ4VTZ1MElxU1VONFVWWEs1SmN6YUI2aEN5VGRJeWZGU2R4NGVtaElqZ1Z6clMtdzBDTER1c0daRVdMUk1zMUpHYjJ1VkR6NEpBRGx4a2JLMFdNN3ZyVEU4WFJtY0ZMcXlLMFFrcnNyRElVUS1PNHB1QS1rSjlFeHUzWTVZblNXTlR6X2tyVGRBZ21uRHNjMjZEWl9ZOXV2SjlxZzJlVVA0dXBsdnhBdFNkeThsSnVNRTNpVVNuUllwNmRuR3pDOC1tQlUtMXZaLXFrZWlzS21leTg4VmRxTVBGaFhyaFU2MEJ0MlN3UHNRQzlDa2xNQ19nY09GZ0E2V2NvVDVFM1BWNFFIUUNjQnRRaFhmYUxKWFlIM0NJMV9UcG1VWWdPaU1GUmpoNzZ5QmVlRlZmbk1R?oc=5",
     "sourceName": "Council of Europe AI Open-Web Discovery",
     "sourceLabelZh": "欧洲委员会 AI 页面发现",
     "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "rm.coe.int",
-    "sourceOrgLabel": "rm.coe.int",
-    "orgMatch": null,
+    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+    "sourceOrgLabel": "www.coe.int",
+    "orgMatch": {
+      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "nameZh": "",
+      "officialDomain": "coe.int",
+      "score": 6.0,
+      "reasons": [
+        "official_domain_match"
+      ]
+    },
     "actionType": [],
     "regions": [],
     "countries": [],
-    "publishedAt": "2026-11-14T08:00:00+00:00",
-    "effectiveDate": "2026-11-14T08:00:00+00:00",
-    "lastSeenAt": "2026-12-28T09:57:13+00:00",
-    "score": 56,
+    "publishedAt": "2026-12-11T08:00:00+00:00",
+    "effectiveDate": "2026-12-11T08:00:00+00:00",
+    "lastSeenAt": "2026-12-29T09:44:05+00:00",
+    "score": 74,
     "scoreReasons": [
       "trusted_domain_discovery",
+      "official_domain_match",
       "official_or_subdomain_match",
-      "ai_cues:ai",
-      "action_cues:forum,program"
+      "ai_cues:artificial intelligence",
+      "action_cues:conference"
     ],
     "reviewStatus": "publish",
     "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
-  },
-  {
-    "id": "act-3ec7625da1f5afa0",
-    "title": "AI answers, you decide: a companion guide to the UNESCO Media and Information Literacy Curriculum",
-    "summary": "AI answers, you decide: a companion guide to the UNESCO Media and Information Literacy Curriculum UNESCO Digital Library",
-    "sourceUrl": "https://unesdoc.unesco.org",
-    "sourceDomain": "unesdoc.unesco.org",
-    "publisherUrl": "https://unesdoc.unesco.org",
-    "publisherDomain": "unesdoc.unesco.org",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBldFEwSTRJZUdGRGFZNVcxVl9kZmRlN3RYU2c1ZGJwR0FkcURKUkRlZTQ4WkdGR3M2VXU0UldvNFBXRmhvMHRaSnRXT1MtRDRtTnQ4aS1xeDB4emt3WW5V?oc=5",
-    "sourceName": "UNESCO AI Open-Web Discovery",
-    "sourceLabelZh": "UNESCO AI 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "UNESCO Digital Library",
-    "sourceOrgLabel": "UNESCO Digital Library",
-    "orgMatch": null,
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-11-11T21:17:19+00:00",
-    "effectiveDate": "2026-11-11T21:17:19+00:00",
-    "lastSeenAt": "2026-12-28T09:57:14+00:00",
-    "score": 50,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_or_subdomain_match",
-      "ai_cues:ai",
-      "action_cues:curriculum"
-    ],
-    "reviewStatus": "publish",
-    "discoveryQuery": "site:unesco.org (\"artificial intelligence\" OR AI) when:180d"
   }
 ]
