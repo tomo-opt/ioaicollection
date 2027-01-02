@@ -28,8 +28,8 @@
       "Peru"
     ],
     "publishedAt": "",
-    "effectiveDate": "2027-01-01T09:55:13+00:00",
-    "lastSeenAt": "2027-01-01T09:55:13+00:00",
+    "effectiveDate": "2027-01-02T09:19:13+00:00",
+    "lastSeenAt": "2027-01-02T09:19:13+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -66,8 +66,8 @@
     ],
     "countries": [],
     "publishedAt": "",
-    "effectiveDate": "2027-01-01T09:55:13+00:00",
-    "lastSeenAt": "2027-01-01T09:55:13+00:00",
+    "effectiveDate": "2027-01-02T09:19:13+00:00",
+    "lastSeenAt": "2027-01-02T09:19:13+00:00",
     "score": 89,
     "scoreReasons": [
       "structured_source",
@@ -77,47 +77,6 @@
     ],
     "reviewStatus": "publish",
     "discoveryQuery": ""
-  },
-  {
-    "id": "act-c221a95f584df1a6",
-    "title": "ECML’s Professional Network Forum meets in Graz to strengthen cooperation and explore the role of AI in language education",
-    "summary": "ECML’s Professional Network Forum meets in Graz to strengthen cooperation and explore the role of AI in language education www.coe.int",
-    "sourceUrl": "https://www.coe.int",
-    "sourceDomain": "coe.int",
-    "publisherUrl": "https://www.coe.int",
-    "publisherDomain": "coe.int",
-    "resolvedUrl": "",
-    "discoveryLink": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhZSjdJMWpRT1kxdTFDZ2NHOGVJSUdvc0FUbHJFcHo1bnAycjA0eHN2cXM2TGlRYTZMdXhnMjRleEgzbV9Zdi04SGQ4ZzIzQzZpQnh2TTg4SEFocTQ4ME5HaWRKb1doU0o2eEhMakJGYWxad1RybnZsd243c1VfQVF0RGRZRlk2UF9DZURrTVJhc2lDQTNSUmlsR2JEeEhQeHFYaVB4M0VsazhoTVhOOG15U0VsQ0JhSWttVE12Wl9EYVNTd1NZU1NsNXNfa3lyMEd6LTB6eE94ZEU0eGZRSGthUXlveDhFWjNvV21iaVRkWHM?oc=5",
-    "sourceName": "Council of Europe AI Open-Web Discovery",
-    "sourceLabelZh": "欧洲委员会 AI 页面发现",
-    "sourceType": "trusted_domain_discovery",
-    "sourceOrg": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-    "sourceOrgLabel": "www.coe.int",
-    "orgMatch": {
-      "nameEn": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-      "nameZh": "",
-      "officialDomain": "coe.int",
-      "score": 6.0,
-      "reasons": [
-        "official_domain_match"
-      ]
-    },
-    "actionType": [],
-    "regions": [],
-    "countries": [],
-    "publishedAt": "2026-12-23T08:41:03+00:00",
-    "effectiveDate": "2026-12-23T08:41:03+00:00",
-    "lastSeenAt": "2027-01-01T09:55:14+00:00",
-    "score": 74,
-    "scoreReasons": [
-      "trusted_domain_discovery",
-      "official_domain_match",
-      "official_or_subdomain_match",
-      "ai_cues:ai",
-      "action_cues:forum"
-    ],
-    "reviewStatus": "publish",
-    "discoveryQuery": "site:coe.int (\"artificial intelligence\" OR AI) when:180d"
   },
   {
     "id": "act-895fecf52d79f8a5",
@@ -140,7 +99,7 @@
     "countries": [],
     "publishedAt": "2026-12-18T14:27:51+00:00",
     "effectiveDate": "2026-12-18T14:27:51+00:00",
-    "lastSeenAt": "2027-01-01T09:55:14+00:00",
+    "lastSeenAt": "2027-01-02T09:19:15+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -172,7 +131,7 @@
     "countries": [],
     "publishedAt": "2026-12-18T08:00:00+00:00",
     "effectiveDate": "2026-12-18T08:00:00+00:00",
-    "lastSeenAt": "2027-01-01T09:55:14+00:00",
+    "lastSeenAt": "2027-01-02T09:19:15+00:00",
     "score": 56,
     "scoreReasons": [
       "trusted_domain_discovery",
@@ -212,7 +171,7 @@
     "countries": [],
     "publishedAt": "2026-12-11T08:00:00+00:00",
     "effectiveDate": "2026-12-11T08:00:00+00:00",
-    "lastSeenAt": "2027-01-01T09:55:14+00:00",
+    "lastSeenAt": "2027-01-02T09:19:14+00:00",
     "score": 74,
     "scoreReasons": [
       "trusted_domain_discovery",
